@@ -1,12 +1,14 @@
 <div align="center">
 
-<img src="https://github.com/APSHORA.png" width="160" style="border-radius:50%;" alt="Apshora Ahmed">
+<img src="https://github.com/APSHORA.png" width="180" alt="Apshora Ahmed">
 
 # Apshora Ahmed
 
-### `AI • MACHINE LEARNING • DEEP LEARNING • COMPUTER VISION • IMAGE PROCESSING`
+### `ARTIFICIAL INTELLIGENCE • MACHINE LEARNING • COMPUTER VISION`
 
-**CSE Student @ IUBAT | Exploring intelligent systems through data, models & experimentation**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=00C7FF&center=true&vCenter=true&width=850&lines=Machine+Learning+%E2%86%92+Deep+Learning;Computer+Vision+%E2%86%92+Image+Processing;Python+for+Artificial+Intelligence;Data+%E2%86%92+Models+%E2%86%92+Intelligence" alt="Apshora Ahmed AI Profile">
+
+**CSE Student @ IUBAT • Learning, building & experimenting with intelligent systems**
 
 <br>
 
@@ -19,15 +21,15 @@
 
 ---
 
-# 🧠 `NEURAL_PROFILE.ai`
+## 🧠 `NEURAL_IDENTITY.ai`
 
 ```yaml
-identity:
+profile:
   name: Apshora Ahmed
   field: Artificial Intelligence & Machine Learning
 
 academic:
-  program: B.Sc. in Computer Science & Engineering
+  degree: B.Sc. in Computer Science & Engineering
   university: IUBAT
 
 focus:
@@ -44,215 +46,222 @@ location:
 
 status:
   - Learning
-  - Experimenting
   - Building
+  - Experimenting
 ```
 
 I’m **Apshora Ahmed**, a Computer Science & Engineering student at **IUBAT** focused on developing practical knowledge in **Artificial Intelligence and Machine Learning**.
 
-My interests center around understanding how models learn from data, how visual information can be interpreted by machines, and how intelligent systems can be improved through experimentation.
+I’m particularly interested in understanding how machines learn from data, how visual information can be interpreted computationally, and how models can be trained, evaluated, and improved through structured experimentation.
 
-I’m especially interested in **Machine Learning, Deep Learning, Computer Vision, Image Processing, and Python-based AI development**.
+My current direction includes **Machine Learning, Deep Learning, Computer Vision, Image Processing, and Python-based AI development**.
 
 ---
 
-# ⚡ `AI_CORE`
+## ⚡ `INTELLIGENCE_STACK`
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0B132B?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-1C2541?style=flat-square)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-3A506B?style=flat-square)
-![Image Processing](https://img.shields.io/badge/Image%20Processing-5BC0BE?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-0B132B?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-1C2541?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer%20Vision-3A506B?style=for-the-badge)
+![Image Processing](https://img.shields.io/badge/Image%20Processing-5BC0BE?style=for-the-badge)
 
 </div>
 
-### `MACHINE_LEARNING`
+### 🤖 Machine Learning
 
-Data Preprocessing • Model Development • Training • Evaluation • Experimentation
+`Data Preprocessing` • `Model Training` • `Model Evaluation` • `Experimentation`
 
-### `DEEP_LEARNING`
+### 🧠 Deep Learning
 
-Neural Networks • CNN Fundamentals • Model Training • Performance Analysis
+`Neural Networks` • `CNN Fundamentals` • `Training Workflows` • `Model Analysis`
 
-### `COMPUTER_VISION`
+### 👁️ Computer Vision
 
-Image Understanding • Classification Concepts • Visual Feature Analysis
+`Image Understanding` • `Image Classification` • `Visual Data Analysis`
 
-### `IMAGE_PROCESSING`
+### 🖼️ Image Processing
 
-Preprocessing • Enhancement • Transformation • Dataset Preparation
+`Preprocessing` • `Enhancement` • `Transformation` • `Dataset Preparation`
 
-### `PYTHON`
+### 🐍 Python
 
-AI Experiments • Data Handling • Model-Oriented Development
+`AI Development` • `Data Handling` • `Model Experimentation`
 
 ---
 
-# 🔬 `MODEL_RESEARCH_LAB`
+## 🔬 `NEURAL_LAB.pipeline`
 
 ```text
-┌────────────────────────────┐
-│        RAW DATA            │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│      PREPROCESSING         │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│   FEATURE / IMAGE ANALYSIS │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│     MODEL DEVELOPMENT      │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│         TRAINING           │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│        EVALUATION          │
-└─────────────┬──────────────┘
-              │
-              ▼
-┌────────────────────────────┐
-│     ANALYZE & IMPROVE      │
-└────────────────────────────┘
+                    RAW DATA
+                       │
+                       ▼
+                DATA PREPARATION
+                       │
+                       ▼
+                FEATURE ANALYSIS
+                       │
+                       ▼
+                   MODEL DESIGN
+                       │
+                       ▼
+                    TRAINING
+                       │
+                       ▼
+                   EVALUATION
+                       │
+                       ▼
+                ANALYZE RESULTS
+                       │
+                       ▼
+               ITERATE & IMPROVE
 ```
 
-> **A good AI model starts with understanding the data — not just choosing an algorithm.**
+> **Good AI starts with understanding the data before trusting the model.**
 
-My learning approach focuses on understanding:
+My goal is not only to run models.
 
-`DATA → MODEL → BEHAVIOR → ERROR → IMPROVEMENT`
+I want to understand:
+
+* why a model performs well
+* why a model fails
+* how data quality affects performance
+* how evaluation reveals limitations
+* how experimentation improves results
 
 ---
 
-# 👁️ `VISION_ENGINE`
+## 👁️ `VISION_ENGINE`
 
 ```python
-vision_pipeline = {
-    "input": "Image / Visual Data",
-    "stage_01": "Preprocessing",
+vision_engine = {
+    "input": "Visual Data",
+    "stage_01": "Image Preprocessing",
     "stage_02": "Feature Understanding",
     "stage_03": "Model Development",
     "stage_04": "Prediction",
     "stage_05": "Evaluation",
-    "output": "Improved Visual Intelligence"
+    "output": "Visual Intelligence"
 }
 ```
 
-### Current Computer Vision Interests
+### Current Vision Interests
 
 `Image Classification`
 
 `Image Preprocessing`
 
-`Visual Data Analysis`
+`Visual Feature Analysis`
 
 `CNN Fundamentals`
 
-`Feature Understanding`
+`Computer Vision Workflows`
 
 `Deep Learning for Images`
 
 ---
 
-# 🤖 `MODEL_MINDSET`
+## 🧬 `NEURAL_NETWORK`
 
 ```text
-OBSERVE
-   ↓
-Understand the problem and the data
-
-PREPARE
-   ↓
-Clean and transform the dataset
-
-BUILD
-   ↓
-Develop an appropriate model
-
-TRAIN
-   ↓
-Allow the model to learn patterns
-
-EVALUATE
-   ↓
-Measure real performance
-
-ANALYZE
-   ↓
-Understand errors and limitations
-
-IMPROVE
-   ↓
-Iterate using evidence
+INPUT DATA
+   ●   ●   ●   ●
+    \ / \ / \ /
+     ●   ●   ●          FEATURE LAYER
+      \ / \ /
+       ●   ●            HIDDEN REPRESENTATION
+        \ /
+         ●              MODEL OUTPUT
+         │
+         ▼
+    PREDICTION
 ```
+
+The part of AI that interests me most is how raw information can gradually become meaningful representations and ultimately produce useful predictions.
 
 ---
 
-# 🧪 `CURRENT_EXPERIMENTS`
+## 🤖 `MODEL_LIFECYCLE`
+
+```text
+UNDERSTAND
+    ↓
+PREPARE DATA
+    ↓
+BUILD MODEL
+    ↓
+  TRAIN
+    ↓
+ VALIDATE
+    ↓
+ EVALUATE
+    ↓
+ANALYZE ERRORS
+    ↓
+ IMPROVE
+```
+
+### My approach
+
+**Understand first. Build second. Evaluate always.**
+
+---
+
+## 🧪 `CURRENT_RESEARCH_MODE`
 
 ```python
 learning_state = {
 
     "machine_learning":
-        "Strengthening ML fundamentals",
+        "Strengthening foundational ML concepts",
 
     "deep_learning":
-        "Exploring neural networks and CNN concepts",
+        "Exploring neural networks and CNN architecture",
 
     "computer_vision":
         "Understanding image-based AI workflows",
 
     "image_processing":
-        "Improving visual-data preprocessing",
+        "Developing stronger visual-data preprocessing skills",
 
     "python":
-        "Building stronger AI development skills"
+        "Building AI experiments and technical workflows"
 }
 ```
 
 ---
 
-# 🛰️ `INTELLIGENCE_MAP`
+## 🛰️ `INTELLIGENCE_MAP`
 
 ```text
-                    ARTIFICIAL INTELLIGENCE
+                     ARTIFICIAL INTELLIGENCE
+                              │
+              ┌───────────────┴───────────────┐
+              │                               │
+       MACHINE LEARNING               COMPUTER VISION
+              │                               │
+        DEEP LEARNING                 IMAGE PROCESSING
+              │                               │
+       MODEL TRAINING                  VISUAL ANALYSIS
+              │                               │
+              └──────────────┬────────────────┘
                              │
-            ┌────────────────┴────────────────┐
-            │                                 │
-     MACHINE LEARNING                  COMPUTER VISION
-            │                                 │
-      DEEP LEARNING                   IMAGE PROCESSING
-            │                                 │
-      MODEL TRAINING                  VISUAL ANALYSIS
-            │                                 │
-            └──────────────┬──────────────────┘
-                           │
-                        PYTHON
-                           │
-                           ▼
-                INTELLIGENT SYSTEMS
+                           PYTHON
+                             │
+                             ▼
+                  INTELLIGENT SYSTEMS
 ```
 
 ---
 
-# 🚀 `BUILD_SPACE`
+## 🚀 `BUILD_SPACE`
 
-This GitHub profile will gradually document work related to:
+This GitHub profile will gradually document practical work related to:
 
 ```text
-AI / ML EXPERIMENTS
+ARTIFICIAL INTELLIGENCE
         │
         ├── Machine Learning
         │
@@ -265,7 +274,7 @@ AI / ML EXPERIMENTS
         └── Python AI Applications
 ```
 
-For future projects, the goal is to document the complete workflow:
+For future AI projects, I aim to document the complete workflow:
 
 ```text
 PROBLEM
@@ -289,70 +298,87 @@ KEY LEARNING
 
 ---
 
-# 📡 `AI_SYSTEM_MONITOR`
+## 💡 `AI_MINDSET`
+
+### `01 // OBSERVE`
+
+Understand the problem before selecting a model.
+
+### `02 // PREPARE`
+
+Clean, transform, and understand the data.
+
+### `03 // BUILD`
+
+Develop an approach appropriate for the problem.
+
+### `04 // TRAIN`
+
+Allow the model to learn meaningful patterns.
+
+### `05 // EVALUATE`
+
+Measure performance using evidence.
+
+### `06 // ANALYZE`
+
+Study errors, limitations, and unexpected behavior.
+
+### `07 // IMPROVE`
+
+Iterate based on what the results reveal.
+
+---
+
+## 📡 `AI_SYSTEM_MONITOR`
 
 ```text
-╔══════════════════════════════════════╗
-║       APSHORA INTELLIGENCE LAB      ║
-╠══════════════════════════════════════╣
-║ DOMAIN        : ARTIFICIAL INTELLIGENCE
-║ ML MODULE     : ACTIVE
-║ VISION ENGINE : ACTIVE
-║ MODEL LAB     : EXPERIMENTING
-║ PYTHON CORE   : ACTIVE
-║ RESEARCH MODE : LEARNING
-╠══════════════════════════════════════╣
-║ STATUS        : BUILDING KNOWLEDGE
-╚══════════════════════════════════════╝
+╔════════════════════════════════════════╗
+║        APSHORA // NEURAL LAB          ║
+╠════════════════════════════════════════╣
+║ DOMAIN          : ARTIFICIAL INTELLIGENCE
+║ ML ENGINE       : ACTIVE
+║ VISION MODULE   : ACTIVE
+║ IMAGE PIPELINE  : ACTIVE
+║ PYTHON CORE     : ACTIVE
+║ MODEL LAB       : EXPERIMENTING
+║ LEARNING MODE   : CONTINUOUS
+╠════════════════════════════════════════╣
+║ SYSTEM STATUS   : BUILDING KNOWLEDGE
+╚════════════════════════════════════════╝
 ```
 
 ---
 
-# 🧬 `LEARNING_PROTOCOL`
-
-```json
-{
-  "01": "Understand the problem",
-  "02": "Study the data",
-  "03": "Prepare the dataset",
-  "04": "Build the model",
-  "05": "Train carefully",
-  "06": "Evaluate objectively",
-  "07": "Analyze mistakes",
-  "08": "Improve iteratively"
-}
-```
-
----
-
-# 🎯 `DIRECTION`
+## 🎯 `CURRENT_DIRECTION`
 
 ```yaml
-primary_domain:
+Primary_Domain:
   Artificial Intelligence & Machine Learning
 
-specialization_direction:
+Core_Direction:
+  - Machine Learning
   - Deep Learning
   - Computer Vision
   - Image Processing
 
-development_language:
+Programming:
   - Python
 
-academic_background:
-  Computer Science & Engineering
+Academic_Background:
+  Computer Science & Engineering — IUBAT
 
-current_objectives:
+Current_Objectives:
   - Strengthen AI fundamentals
-  - Build practical AI projects
-  - Improve model development skills
-  - Understand model behavior
-  - Document technical learning
+  - Develop practical model-building skills
+  - Explore visual intelligence
+  - Build documented AI projects
+  - Improve through experimentation
 ```
 
 ---
 
-# 🌐 `NEURAL_LINK`
+## 🌐 `NEURAL_LINK`
 
 <div align="center">
 
@@ -370,7 +396,7 @@ current_objectives:
 
 [![Facebook](https://img.shields.io/badge/FACEBOOK-Apshora%20Ahmed-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)](https://www.facebook.com/share/1JsjzTEJHB/)
 
-[![Phone](https://img.shields.io/badge/PHONE-%2B880%201968--240991-00C853?style=for-the-badge\&logo=googlevoice\&logoColor=white)](tel:+8801968240991)
+[![Phone](https://img.shields.io/badge/PHONE-%2B880%201968--240991-00897B?style=for-the-badge)](tel:+8801968240991)
 
 </div>
 
@@ -398,14 +424,14 @@ LOCATION   → Dhaka, Bangladesh
 
 <div align="center">
 
-# `DATA → MODEL → INTELLIGENCE`
+## `DATA → PATTERNS → MODELS → INTELLIGENCE`
 
-### `LEARN • EXPERIMENT • EVALUATE • IMPROVE`
+### `LEARN • BUILD • TRAIN • EVALUATE • IMPROVE`
 
-**Exploring how data becomes intelligence — one model at a time.**
+**Exploring how data becomes intelligence — one experiment at a time.**
 
 <br>
 
-`APSHORA_AI_LAB // SYSTEM ACTIVE`
+`APSHORA_NEURAL_LAB // SYSTEM ACTIVE`
 
 </div>
