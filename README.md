@@ -2,7 +2,7 @@
 
 <img src="https://github.com/APSHORA.png" width="180" alt="Apshora Ahmed">
 
-# Apshora Ahmed
+# Opsora Ahmed
 
 ### `ARTIFICIAL INTELLIGENCE • MACHINE LEARNING • COMPUTER VISION`
 
