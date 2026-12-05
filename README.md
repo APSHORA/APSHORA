@@ -25,7 +25,7 @@
 
 ```yaml
 profile:
-  name: Apshora Ahmed
+  name: Opsora Ahmed
   field: Artificial Intelligence & Machine Learning
 
 academic:
@@ -50,7 +50,7 @@ status:
   - Experimenting
 ```
 
-I’m **Apshora Ahmed**, a Computer Science & Engineering student at **IUBAT** focused on developing practical knowledge in **Artificial Intelligence and Machine Learning**.
+I’m **Opsora Ahmed**, a Computer Science & Engineering student at **IUBAT** focused on developing practical knowledge in **Artificial Intelligence and Machine Learning**.
 
 I’m particularly interested in understanding how machines learn from data, how visual information can be interpreted computationally, and how models can be trained, evaluated, and improved through structured experimentation.
 
